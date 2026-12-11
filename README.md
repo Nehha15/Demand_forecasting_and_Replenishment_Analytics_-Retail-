@@ -96,8 +96,5 @@ Modular structure separating:
 - Evaluation  
 - Inventory simulation  
 
----
 
-## 🚀 Key Takeaway
 
-Improved forecast accuracy translated into materially lower stockout cost and higher service level — demonstrating how data science can directly support availability and supply chain decision-making in grocery retail.
